@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Based Pulmonary Disorder Detection Report</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 1in;
+    }
+
+    body {
+      font-family: "Times New Roman", serif;
+      font-size: 14pt;
+      line-height: 1.6;
+      color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page {
+      page-break-after: always;
+      min-height: 1000px;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .justify {
+      text-align: justify;
+    }
+
+    .title-page {
+      padding-top: 80px;
+    }
+
+    .title {
+      font-size: 22pt;
+      font-weight: bold;
+      text-align: center;
+      margin: 0 40px 30px 40px;
+      line-height: 1.4;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-style: italic;
+      font-size: 15pt;
+      margin: 18px 40px;
+      line-height: 1.5;
+    }
+
+    .degree {
+      text-align: center;
+      font-size: 17pt;
+      font-weight: bold;
+      margin: 28px 0;
+    }
+
+    .small-center {
+      text-align: center;
+      margin: 8px 0;
+    }
+
+    .student-table {
+      width: 75%;
+      margin: 45px auto 60px auto;
+      border-collapse: collapse;
+      font-size: 15pt;
+    }
+
+    .student-table td {
+      padding: 3px 0;
+      vertical-align: top;
+    }
+
+    .student-table td:last-child {
+      text-align: right;
+      width: 42%;
+    }
+
+    .guide {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 15pt;
+    }
+
+    .college {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 15pt;
+      line-height: 1.5;
+    }
+
+    h1 {
+      font-size: 18pt;
+      text-align: center;
+      margin: 20px 0 30px 0;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: 16pt;
+      margin: 26px 0 12px 0;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      font-size: 14pt;
+      margin: 18px 0 10px 0;
+    }
+
+    p {
+      margin: 0 0 12px 0;
+      text-align: justify;
+    }
+
+    ul, ol {
+      margin: 0 0 12px 28px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .signature-row {
+      width: 100%;
+      margin-top: 60px;
+      border-collapse: collapse;
+    }
+
+    .signature-row td {
+      width: 50%;
+      text-align: center;
+      padding-top: 50px;
+      font-weight: bold;
+    }
+
+    .toc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    .toc-table td {
+      padding: 6px 0;
+      vertical-align: top;
+    }
+
+    .toc-table td:last-child {
+      text-align: right;
+      width: 15%;
+    }
+  </style>
+</head>
+<body>
+  <div class="page title-page">
+    <div class="title">AI Based Pulmonary Disorder Detection, Precaution, and Prescription Using Patient and Imaging Data</div>
+    <div class="subtitle">A Project report submitted in partial fulfillment of the academic requirements for the award of the Degree of</div>
+    <div class="degree">BACHELOR OF ENGINEERING</div>
+    <div class="small-center">in</div>
+    <div class="degree">INFORMATION TECHNOLOGY</div>
+    <div class="small-center">by</div>
+
+    <table class="student-table">
+      <tr>
+        <td>C Nishanth Reddy</td>
+        <td>2451-22-737-088</td>
+      </tr>
+      <tr>
+        <td>M Srujan</td>
+        <td>2451-22-737-098</td>
+      </tr>
+      <tr>
+        <td>U Vamshi</td>
+        <td>2451-22-737-313</td>
+      </tr>
+    </table>
+
+    <div class="guide">
+      <div>Under the Guidance of</div>
+      <div><b>S. CH. Vijaya Bhaskar</b></div>
+      <div>Sr. Assistant Professor &amp; AHOD, ITD</div>
+    </div>
+
+    <div class="college">
+      <div>Department of Information Technology</div>
+      <div><b>MVSR ENGINEERING COLLEGE</b></div>
+      <div>(An Autonomous Institution)</div>
+      <div>(Affiliated to Osmania University &amp; Recognized by AICTE)</div>
+      <div>Nadergul, Hyderabad - 501510</div>
+      <div>AY: 2025-26</div>
+    </div>
+  </div>
+
+  <div class="page">
+    <h1>Certificate</h1>
+    <p>This is to certify that the project report entitled <b>"AI Based Pulmonary Disorder Detection, Precaution, and Prescription Using Patient and Imaging Data"</b> is a bonafide work carried out by <b>C Nishanth Reddy (2451-22-737-088), M Srujan (2451-22-737-098), and U Vamshi (2451-22-737-313)</b> in partial fulfillment of the requirements for the award of the degree of <b>Bachelor of Engineering in Information Technology</b> from <b>MVSR Engineering College</b> during the academic year <b>2025-26</b>, under my guidance and supervision.</p>
+
+    <table class="signature-row">
+      <tr>
+        <td>Guide<br>S. CH. Vijaya Bhaskar<br>Sr. Assistant Professor &amp; AHOD, ITD</td>
+        <td>Head of the Department<br>Department of Information Technology</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="page">
+    <h1>Declaration</h1>
+    <p>We hereby declare that the project work entitled <b>"AI Based Pulmonary Disorder Detection, Precaution, and Prescription Using Patient and Imaging Data"</b> submitted by us is an original work carried out under the guidance of <b>S. CH. Vijaya Bhaskar</b>, Sr. Assistant Professor &amp; AHOD, ITD, Department of Information Technology, MVSR Engineering College. This report has not been submitted earlier, either in full or in part, for the award of any degree or diploma in any institution.</p>
+
+    <p class="center" style="margin-top: 40px;"><b>Submitted By</b></p>
+    <table class="student-table" style="margin-top: 20px;">
+      <tr>
+        <td>C Nishanth Reddy</td>
+        <td>2451-22-737-088</td>
+      </tr>
+      <tr>
+        <td>M Srujan</td>
+        <td>2451-22-737-098</td>
+      </tr>
+      <tr>
+        <td>U Vamshi</td>
+        <td>2451-22-737-313</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="page">
+    <h1>Acknowledgement</h1>
+    <p>We express our sincere gratitude to <b>S. CH. Vijaya Bhaskar</b>, Sr. Assistant Professor &amp; AHOD, Department of Information Technology, MVSR Engineering College, for his valuable guidance, encouragement, and continuous support throughout the development of this project. We also thank the faculty members of the Information Technology Department for their suggestions and technical support. We are grateful to our institution, <b>MVSR Engineering College</b>, for providing the necessary environment and facilities to complete this work successfully. Finally, we thank our family members and friends for their motivation and encouragement during the course of this project.</p>
+  </div>
+
+  <div class="page">
+    <h1>Abstract</h1>
+    <p>The AI Based Pulmonary Disorder Detection, Precaution, and Prescription Using Patient and Imaging Data system is an intelligent healthcare application developed to assist in the early identification of pulmonary diseases from chest X-ray images. The system uses deep learning, specifically a DenseNet121-based classification model, to analyze X-ray images and classify them into categories such as COVID-19, Lung Opacity, Viral Pneumonia, and Normal. A React-based frontend and a Flask-TensorFlow backend are integrated to provide a smooth workflow for image upload, prediction, and result visualization. The system also generates Grad-CAM heatmaps to improve interpretability by highlighting the image regions influencing the prediction. In addition, it supports patient-context-aware triage insights, precautionary suggestions, and basic prescription-oriented guidance to make the output more clinically meaningful. The model can also be retrained on custom datasets, making the proposed solution adaptable and useful for future medical imaging applications.</p>
+
+    <h2>Keywords</h2>
+    <p>Artificial Intelligence, Deep Learning, Pulmonary Disease Detection, Chest X-ray Analysis, DenseNet121, Grad-CAM</p>
+  </div>
+
+  <div class="page">
+    <h1>Table of Contents</h1>
+    <table class="toc-table">
+      <tr><td>1. Introduction</td><td>1</td></tr>
+      <tr><td>2. Problem Statement</td><td>2</td></tr>
+      <tr><td>3. Objectives</td><td>3</td></tr>
+      <tr><td>4. Existing System</td><td>4</td></tr>
+      <tr><td>5. Proposed System</td><td>5</td></tr>
+      <tr><td>6. System Requirements</td><td>6</td></tr>
+      <tr><td>7. System Architecture</td><td>7</td></tr>
+      <tr><td>8. Modules Description</td><td>8</td></tr>
+      <tr><td>9. Methodology</td><td>10</td></tr>
+      <tr><td>10. Results and Discussion</td><td>11</td></tr>
+      <tr><td>11. Advantages</td><td>12</td></tr>
+      <tr><td>12. Applications</td><td>13</td></tr>
+      <tr><td>13. Future Scope</td><td>14</td></tr>
+      <tr><td>14. Conclusion</td><td>15</td></tr>
+      <tr><td>15. References</td><td>16</td></tr>
+    </table>
+  </div>
+
+  <div class="page">
+    <h1>1. Introduction</h1>
+    <p>Pulmonary diseases such as COVID-19, viral pneumonia, and lung opacity affect a large number of people and require timely diagnosis for effective treatment. Chest X-ray imaging is one of the most widely used methods for preliminary assessment of lung conditions. However, manual interpretation of X-rays depends heavily on the expertise and availability of radiologists, which can lead to delays in diagnosis, especially in busy hospitals or low-resource settings. To address this issue, this project presents an AI-based pulmonary disorder detection system that uses deep learning to analyze chest X-ray images and produce fast, accurate, and explainable predictions. The system also incorporates patient-related details to generate precautionary and prescription-oriented support, making it more useful for practical healthcare assistance.</p>
+
+    <h1>2. Problem Statement</h1>
+    <p>The growing number of pulmonary disease cases has created a need for faster and more reliable diagnosis from chest X-ray images. Traditional diagnosis depends on manual interpretation, which can be time-consuming and may vary between specialists. There is a need for an intelligent system that can automatically detect major pulmonary disorders, provide interpretable results, and support timely medical decision-making.</p>
+
+    <h1>3. Objectives</h1>
+    <ol>
+      <li>To develop an AI-based system for analyzing chest X-ray images.</li>
+      <li>To detect pulmonary diseases such as COVID-19, viral pneumonia, and lung opacity.</li>
+      <li>To classify X-ray images into normal and abnormal categories accurately.</li>
+      <li>To provide visual explanations of predictions using Grad-CAM.</li>
+      <li>To support faster and more informed clinical decision-making.</li>
+      <li>To reduce the manual workload of radiologists and healthcare professionals.</li>
+      <li>To enable retraining of the model using custom medical image datasets.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h1>4. Existing System</h1>
+    <p>In the existing system, pulmonary diseases are generally identified through manual examination of chest X-rays by radiologists and physicians. Although this method is clinically standard, it requires expert knowledge, consumes time, and may be affected by human error or workload. Traditional systems also provide limited automation and do not usually include explainable AI support, automatic triage, or integrated digital recommendations. As a result, there is a need for a more efficient and intelligent diagnostic support solution.</p>
+
+    <h1>5. Proposed System</h1>
+    <p>The proposed system is an AI-powered pulmonary disease detection platform that analyzes chest X-ray images to identify conditions such as COVID-19, viral pneumonia, lung opacity, and normal cases. It uses a DenseNet121-based deep learning model for classification and integrates a React frontend with a Flask and TensorFlow backend for smooth interaction. The system generates Grad-CAM heatmaps for explainable predictions, rejects irrelevant image uploads, and uses patient information such as age, symptoms, oxygen saturation, temperature, smoking status, and comorbidities to provide triage insights, precautions, and supportive prescription-oriented recommendations.</p>
+
+    <h3>Proposed System in Points</h3>
+    <ul>
+      <li>Upload chest X-ray images through a web-based interface.</li>
+      <li>Process images using a Flask and TensorFlow backend.</li>
+      <li>Classify images into COVID-19, Lung Opacity, Viral Pneumonia, or Normal.</li>
+      <li>Use a DenseNet121-based deep learning model for prediction.</li>
+      <li>Generate Grad-CAM heatmaps for visual explanation of results.</li>
+      <li>Reject irrelevant or non-X-ray image uploads.</li>
+      <li>Provide patient-based triage insights to support clinical decisions.</li>
+    </ul>
+  </div>
+
+  <div class="page">
+    <h1>6. System Requirements</h1>
+    <h3>Hardware Requirements</h3>
+    <ul>
+      <li>Processor: Intel Core i5 or above</li>
+      <li>RAM: 8 GB or above</li>
+      <li>Storage: 20 GB free disk space</li>
+      <li>System: Laptop/Desktop</li>
+    </ul>
+
+    <h3>Software Requirements</h3>
+    <ul>
+      <li>Operating System: Windows / macOS / Linux</li>
+      <li>Frontend: React, Vite, HTML, CSS, JavaScript</li>
+      <li>Backend: Python, Flask</li>
+      <li>Libraries: TensorFlow, NumPy, Pillow, Matplotlib, Flask-CORS</li>
+      <li>IDE/Editor: VS Code or equivalent</li>
+      <li>Browser: Google Chrome / Microsoft Edge</li>
+    </ul>
+
+    <h1>7. System Architecture</h1>
+    <p>The system consists of two major layers: the frontend and the backend. The frontend is developed using React and Vite, where the user uploads a chest X-ray image and enters patient information. The backend is implemented using Flask and TensorFlow. Once an image is received, the backend preprocesses it, validates whether it is a relevant chest X-ray, and passes it to the trained DenseNet121 model for prediction. The model returns the disease class and confidence scores. A Grad-CAM heatmap is then generated to highlight the image regions influencing the decision. The system further combines prediction results with patient context to provide precautionary notes, triage levels, and supportive clinical guidance. Finally, all results are displayed on the frontend dashboard.</p>
+  </div>
+
+  <div class="page">
+    <h1>8. Modules Description</h1>
+    <h3>8.1 Image Upload Module</h3>
+    <p>This module allows users to upload chest X-ray images through the web interface. It supports image file selection and preview before analysis.</p>
+
+    <h3>8.2 Image Validation Module</h3>
+    <p>This module checks whether the uploaded image is a valid chest X-ray. Irrelevant or non-medical images are rejected to ensure meaningful predictions.</p>
+
+    <h3>8.3 Disease Classification Module</h3>
+    <p>This module uses a trained DenseNet121 deep learning model to classify the X-ray image into one of the pulmonary disease categories: COVID-19, Lung Opacity, Viral Pneumonia, or Normal.</p>
+
+    <h3>8.4 Explainability Module</h3>
+    <p>This module generates Grad-CAM heatmaps to visually explain which regions of the chest X-ray influenced the prediction.</p>
+
+    <h3>8.5 Patient Context and Triage Module</h3>
+    <p>This module considers additional patient details such as age, symptoms, oxygen saturation, temperature, smoking history, and comorbidities to provide triage-level insights and risk awareness.</p>
+
+    <h3>8.6 Recommendation Module</h3>
+    <p>This module provides precautionary suggestions and supportive prescription-oriented guidance based on the predicted condition and patient context. It is designed as an assistance feature and not as a replacement for professional medical advice.</p>
+
+    <h3>8.7 Model Training Module</h3>
+    <p>This module supports retraining of the model on custom datasets using transfer learning, class balancing, data augmentation, and fine-tuning.</p>
+  </div>
+
+  <div class="page">
+    <h1>9. Methodology</h1>
+    <p>The project follows a deep learning based methodology for pulmonary disorder detection. First, a chest X-ray dataset containing multiple disease categories is organized into class folders. The input images are resized and normalized before being passed to the model. A DenseNet121 architecture pretrained on ImageNet is used as the base model, and transfer learning is applied for efficient training. The classification head is trained initially, followed by fine-tuning of the later layers of the DenseNet backbone. Class weights are used to handle dataset imbalance, and data augmentation techniques such as random flip, rotation, zoom, and contrast adjustment are applied to improve generalization. During inference, the trained model predicts the disease category and confidence values. A Grad-CAM heatmap is generated for explainability, and patient information is used to compute triage context and recommendation outputs.</p>
+
+    <h1>10. Results and Discussion</h1>
+    <p>The developed system successfully performs pulmonary disease classification from chest X-ray images and displays the result through an interactive web interface. It produces the predicted class, confidence scores, and disease-wise findings for each uploaded image. The Grad-CAM visualization improves transparency by highlighting the lung regions that influenced the model's output. The irrelevant-image detection feature prevents misuse by rejecting unrelated images. In addition, the patient-context-aware advice module improves practical usefulness by generating triage-related suggestions. The system demonstrates how AI can support faster preliminary screening and provide interpretable assistance in pulmonary healthcare applications.</p>
+  </div>
+
+  <div class="page">
+    <h1>11. Advantages</h1>
+    <ul>
+      <li>Provides faster preliminary analysis of chest X-ray images.</li>
+      <li>Reduces dependency on fully manual screening.</li>
+      <li>Improves interpretability through Grad-CAM visualizations.</li>
+      <li>Supports triage and patient-context-aware decision assistance.</li>
+      <li>Detects multiple pulmonary conditions in a single platform.</li>
+      <li>Rejects irrelevant image uploads to improve reliability.</li>
+      <li>Can be retrained with custom datasets for future improvement.</li>
+    </ul>
+
+    <h1>12. Applications</h1>
+    <ul>
+      <li>Hospitals and diagnostic centers</li>
+      <li>Radiology assistance systems</li>
+      <li>Telemedicine platforms</li>
+      <li>Clinical decision support tools</li>
+      <li>Medical research and academic projects</li>
+      <li>Preliminary pulmonary disease screening systems</li>
+    </ul>
+
+    <h1>13. Future Scope</h1>
+    <p>The project can be extended in several ways to improve accuracy and real-world usability. More pulmonary conditions can be added to the classification system using larger and more diverse datasets. The platform can be integrated with electronic health records and hospital information systems for end-to-end workflow support. Real prescription generation can be enhanced with doctor-in-the-loop validation and medically verified protocols. Future versions can also support CT scan analysis, multilingual interfaces, cloud deployment, mobile access, and stronger performance evaluation using larger clinical datasets.</p>
+  </div>
+
+  <div class="page">
+    <h1>14. Conclusion</h1>
+    <p>The AI Based Pulmonary Disorder Detection, Precaution, and Prescription Using Patient and Imaging Data system demonstrates how artificial intelligence can be effectively used to detect lung diseases from chest X-ray images in a fast and reliable manner. By applying deep learning techniques, the system classifies conditions such as COVID-19, viral pneumonia, and lung opacity while also providing visual explanations through Grad-CAM for better transparency. It supports healthcare professionals by offering quicker diagnostic assistance and reducing manual effort. The project highlights the importance of explainable AI in medical imaging and shows strong potential for improving pulmonary disease screening and clinical decision-making.</p>
+
+    <h1>15. References</h1>
+    <ol>
+      <li>TensorFlow Documentation, https://www.tensorflow.org/</li>
+      <li>Flask Documentation, https://flask.palletsprojects.com/</li>
+      <li>React Documentation, https://react.dev/</li>
+      <li>Rajpurkar, P. et al., Deep Learning for Chest Radiograph Diagnosis.</li>
+      <li>Selvaraju, R. R. et al., Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization.</li>
+    </ol>
+  </div>
+</body>
+</html>
